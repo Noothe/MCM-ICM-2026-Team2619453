@@ -36,10 +36,13 @@
 
 ### 目录补充说明
 **01_Paper**：聚焦参赛论文交付物，Paper_Source 目录留存论文撰写的原始素材，便于后续复盘或修改；
+
 **02_Code**：代码按 4 个核心模型维度拆分，文件名直接体现模型功能，无冗余通用模块，贴合实际参赛代码交付的精简风格；
+
 **03_Data**：
     Raw_Data 存放 NASA/IAA 等权威来源的原始 PDF 文献，确保数据溯源可核验；
     Processed_Data 按问题维度拆分 CSV 文件，文件名清晰对应各问题的建模数据，可直接加载至对应模型代码；
+    
 **04_Model**：通过Model_Doc.md统一管理模型说明文档，替代零散的模型文件，适配实际参赛的轻量化交付需求。
 
 
@@ -74,7 +77,7 @@
 Python 3.9+（核心代码均基于Python实现，无其他语言依赖）
 
 ### 核心依赖库
-请进入`02_Code`文件夹，执行`pip install -r requirements.txt`一键安装：
+请进入`02_Code`文件夹，执行`pip install -r requirements.txt`一键安装：Please enter the `02_Code` folder and execute `pip install -r requirements.txt` to install all the required packages with one click.
     pymoo==0.6.1 # NSGA-II 多目标优化
     numpy==1.24.3 # 数值计算与向量化模拟
     scipy==1.10.1 # 优化算法与统计分析
