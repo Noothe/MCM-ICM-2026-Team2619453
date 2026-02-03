@@ -1,0 +1,4 @@
+Scenario,Elevator Allocation (tons),Rocket Allocation (tons),Total Time (years),NPV Cost (trillion USD),Notes,Source
+Pure-Elevator,100000000,0,186.2,,Outperformed by hybrid,Problem 1
+Pure-Rocket,0,100000000,381.0,,Highest time & risk,Problem 1
+Hybrid Knee-Point Optimum,65000000,35000000,162.9,1.49,Recommended balanced point (6.5×10^7 tons elevator),Problem 1 & Summary

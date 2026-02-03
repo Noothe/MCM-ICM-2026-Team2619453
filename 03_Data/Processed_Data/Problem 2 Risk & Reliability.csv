@@ -1,0 +1,5 @@
+Parameter,Value,Unit,Notes,Source
+Monte Carlo Simulations,500,runs,Stochastic reliability assessment,Problem 2 & Summary
+Hybrid Scheme Completion Rate,100,%,Project completion & full budget compliance,Problem 2
+Most Influential Factor,Rocket operational costs,-,From sensitivity analysis,Problem 2
+Key Synergy Observed,Nonlinear between elevator failure rate and maintenance duration,-,Risk matrix mentioned,Problem 2

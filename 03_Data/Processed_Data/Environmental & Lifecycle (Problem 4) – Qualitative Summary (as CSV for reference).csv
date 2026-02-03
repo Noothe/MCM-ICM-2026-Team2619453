@@ -1,0 +1,4 @@
+Aspect,Description,Quantitative Output,Notes,Source
+Elevator Environmental Feature,Environmental payback period (high embodied carbon in construction, low operational),None given,Qualitative,Problem 4 & Summary
+Rocket Short-term Advantage,May be more environmentally friendly for short-term missions,None given,Qualitative,Problem 4
+Integration Method,Two-stage dynamic programming (rocket rush construction + elevator stable operation) + CPM,None given,Upgrades to full lifecycle optimization,Problem 4

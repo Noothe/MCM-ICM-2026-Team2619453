@@ -1,0 +1,9 @@
+Parameter,Value,Unit,Notes,Source
+Strategy Description,"Rockets first, elevators as mainstay",-,Phased implementation,Problem 5 & Summary
+Phase 1 Period,2050-2065,years,Rapid startup with rockets,Problem 5
+Phase 2 Period,After 2065,-,Elevators primary transport,Problem 5
+Total Duration,80,years,Approximate for balanced scenario,Problem 5 & Summary
+NPV Cost,0.70,trillion USD,Net present value for this plan,Problem 5 & Summary
+Annual Water Supply (Operational),182500,metric tons/year,Delivered via elevators,Problem 5
+Water Delivery Cycle,11.7,days,Elevator-based cycle,Problem 5
+Environmental Controls,"Low-carbon rockets + embodied carbon management",-,To ensure sustainability,Problem 5

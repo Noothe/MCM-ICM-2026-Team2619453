@@ -1,0 +1,8 @@
+Parameter,Value,Unit,Notes,Source Section
+Total Material to Transport,100000000,metric tons,"100 million tons (main value; note: '1 billion tons' typo in Our Work p5)",Summary & Introduction
+Target Population,100000,persons,For 100,000-person lunar base,Summary & Problem 3
+Target Construction Start Year,2050,year,By 2050 scenario,Summary & Problem 5
+Annual Discount Rate,Annual discount rate (numerical value not specified),-,Time value of money,Our Work
+Transportation Modes,Space Elevator + Rockets (hybrid),-,Core of HTOM-LB model,All sections
+Team Control Number,2619453,-,MCM/ICM team ID,Summary Sheet
+Problem Chosen,B,-,MCM/ICM Problem B,Summary Sheet

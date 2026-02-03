@@ -1,0 +1,8 @@
+Parameter,Value,Unit,Notes,Source
+Annual Water Demand,182500,metric tons/year,Based on 100,000 persons,Problem 3 & Summary
+Per Person Daily Water Requirement,50,liters/person/day,Assumption,Problem 3
+Recycling Efficiency,90,%,Conservative value,Problem 3 & Literature
+Optimal Replenishment Quantity,5850,metric tons,EOQ optimal batch,Problem 3 & Summary
+Replenishment Cycle Frequency,11.7,days,EOQ optimal interval,Problem 3 & Summary
+Annual Operating Cost (Elevator Only),1.05,billion USD/year,If fully supplied by elevator,Problem 3 & Summary
+Critical Capacity Threshold,<34,% of annual demand,Costs increase nonlinearly below this,Problem 3
